@@ -174,7 +174,7 @@ Nutthon is **PURELY EXPERIMENTAL** and may have but not limited to:
 
 If you like Nutthon, you should check out my other creations/creations i'm affiliated with!:
 
-- Tales Of The Graveyard (It has Nutthon too!): [Discord server](https://discord.gg/zAfqwYFqA3), Roblox Game(Sorry, not released to the public... yet.)
+- TOWERCORE (It has Nutthon too!): [Discord server](https://discord.gg/j85aGYx7K), Roblox Game(Sorry, not released to the public... yet.)
 
 ## Will new features be added?
 
