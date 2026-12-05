@@ -11,6 +11,7 @@ Want to see Frequent Questions? Go to the [FAQ Section](#frequently-asked-questi
 ---
 
 # TOS & Privacy Policy
+
 Since Nutthon is open to all discord users,
 We need to set baselines for those who use our bots.
 By using our bot, you agree to these forms,
@@ -155,6 +156,7 @@ By using Nutthon, you acknowledge this Privacy Policy.
 For questions, concerns, or reports regarding these Terms of service or Privacy Policy, contact:
 
 - **Developer:** Nut, contactable by [Discord](https://discord.com/users/1426434936365383761)
+<<<<<<< Updated upstream
 
 - **Support Server:** [Nut.com](https://discord.gg/BnpPe5sh5c)
 
@@ -181,3 +183,6 @@ If you like Nutthon, you should check out my other creations/creations i'm affil
 Yes! Quite frequently actually, as this is WIP and is experimental.
 But, of course, with great things come great interruptions.
 Nutthon will be turned off frequently and is only online from Singapore Time 12pm-9pm (maybe even later).
+=======
+- **Support Server:** [Nut.com](https://discord.gg/BnpPe5sh5c)
+>>>>>>> Stashed changes
