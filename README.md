@@ -168,7 +168,9 @@ For questions, concerns, or reports regarding these Terms of service or Privacy 
 ## What is Nutthon?
 
 Nutthon is a bot tweaked for the fun of users, server commands, and much more!
+
 Although it may seem great, if you havent seen the [TOS](#terms-of-service) _which you should go check out_,
+
 Nutthon is **PURELY EXPERIMENTAL** and may have but not limited to:
 
 - Bugs
@@ -182,6 +184,9 @@ If you like Nutthon, you should check out my other creations/creations i'm affil
 ## Will new features be added?
 
 Yes! Quite frequently actually, as this is WIP and is experimental.
+
 But, of course, with great things come great interruptions.
+
 ~~Nutthon will be turned off frequently and is only online from Singapore Time 12pm-9pm (maybe even later).~~
+
 Nutthon finally has a working server thanks to Railway, thank you for supporting Nutthon!
