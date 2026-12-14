@@ -118,6 +118,7 @@ Collected information is used to:
 - Maintain user-specific settings and information.
 - Operate economy-related features.
 - Operate the ticket system to create new ticket channels within the target category.
+- Operate the dropdown role system to trace back the original dropdown role dropdown to ensure it is still working even after sessions
 - Provide the bot's functionality.
 - Maintain consistency between bot sessions.
 
