@@ -123,7 +123,7 @@ Collected information is used to:
 
 ## 3. Data Storage
 
-Nutthon stores user-associated information in its data storage system.
+Nutthon stores user and server-associated information in its data storage system.
 
 Access to stored information should be restricted to authorized personnel responsible for maintaining the bot.
 
