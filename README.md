@@ -97,7 +97,7 @@ By using Nutthon, you agree to these Terms of Service.
 
 # Privacy Policy
 
-**Effective Date:** November 7, 2026
+UPDATED AS OF 14 DECEMBER 2026
 
 This Privacy Policy explains how Nutthon collects, stores, and uses information when you interact with the bot.
 
@@ -106,6 +106,8 @@ This Privacy Policy explains how Nutthon collects, stores, and uses information 
 Nutthon may collect and store the following information:
 
 - **Discord User IDs:** Used to identify individual users.
+- **Server IDs:** Used to identify individual servers.
+- **Channel and Category IDs:** Used to identify different channels and categories.
 - **User-Associated Data:** Information associated with your account within Nutthon.
 - **Economy Data:** Data used by Nutthon's economy commands, including user balances and other economy-related information.
 
@@ -116,12 +118,14 @@ Collected information is used to:
 - Identify users interacting with Nutthon.
 - Maintain user-specific settings and information.
 - Operate economy-related features.
+- Operate the ticket system to create new ticket channels within the target category.
+- Operate the dropdown role system to trace back the original dropdown role dropdown to ensure it is still working even after sessions
 - Provide the bot's functionality.
 - Maintain consistency between bot sessions.
 
 ## 3. Data Storage
 
-Nutthon stores user-associated information in its data storage system.
+Nutthon stores user and server-associated information in its data storage system.
 
 Access to stored information should be restricted to authorized personnel responsible for maintaining the bot.
 
@@ -156,9 +160,8 @@ By using Nutthon, you acknowledge this Privacy Policy.
 For questions, concerns, or reports regarding these Terms of service or Privacy Policy, contact:
 
 - **Developer:** Nut, contactable by [Discord](https://discord.com/users/1426434936365383761)
-<<<<<<< Updated upstream
-
 - **Support Server:** [Nut.com](https://discord.gg/BnpPe5sh5c)
+- **Through nutthon:** There will be a "/nutthon-report" command soon, Stay tuned!
 
 ---
 
@@ -167,7 +170,9 @@ For questions, concerns, or reports regarding these Terms of service or Privacy 
 ## What is Nutthon?
 
 Nutthon is a bot tweaked for the fun of users, server commands, and much more!
+
 Although it may seem great, if you havent seen the [TOS](#terms-of-service) _which you should go check out_,
+
 Nutthon is **PURELY EXPERIMENTAL** and may have but not limited to:
 
 - Bugs
@@ -181,8 +186,12 @@ If you like Nutthon, you should check out my other creations/creations i'm affil
 ## Will new features be added?
 
 Yes! Quite frequently actually, as this is WIP and is experimental.
+
 But, of course, with great things come great interruptions.
 Nutthon will be turned off frequently and is only online from Singapore Time 12pm-9pm (maybe even later).
 =======
-- **Support Server:** [Nut.com](https://discord.gg/BnpPe5sh5c)
->>>>>>> Stashed changes
+
+~~Nutthon will be turned off frequently and is only online from Singapore Time 12pm-9pm (maybe even later).~~
+
+Nutthon finally has a working server thanks to Railway, thank you for supporting Nutthon!
+>>>>>>> ff22b607be0c24411a0672da2d74773a22404d07
