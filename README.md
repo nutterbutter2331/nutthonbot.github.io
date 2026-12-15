@@ -1,10 +1,12 @@
 # Hello
 
-Welcome to the official Nutthon (bot) documentation.
+Welcome to the official Nutthon website!
 
 View our [Terms of Service](#terms-of-service) and [Privacy Policy](#privacy-policy)
 
 Wait! Don't have our bot yet? [**_Invite it!_**](https://discord.com/oauth2/authorize?client_id=1565976724645085335&permissions=8&integration_type=0&scope=applications.commands+bot)
+
+and, also Join our [Discord Server](https://discord.gg/adtFJWh6VM)! It has Nutthon and also can notify when nutthon is updated!
 
 Want to see Frequent Questions? Go to the [FAQ Section](#frequently-asked-questions)
 
