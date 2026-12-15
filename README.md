@@ -1,8 +1,8 @@
 # Hello
 
-Welcome to the official Nutthon website!
+Welcome to the official Nutthon site!
 
-View our [Terms of Service](#terms-of-service) and [Privacy Policy](#privacy-policy)
+View our [Terms of Service](#terms-of-service) and [Privacy Policy](#privacy-policy)!
 
 Wait! Don't have our bot yet? [**_Invite it!_**](https://discord.com/oauth2/authorize?client_id=1565976724645085335&permissions=8&integration_type=0&scope=applications.commands+bot)
 
@@ -17,6 +17,7 @@ Since Nutthon is open to all discord users,
 We need to set baselines for those who use our bots.
 By using our bot, you agree to these forms,
 if you disagree, then **you _should not_ use our bot**
+
 **NO EXCEPTIONS.**
 
 # Terms of Service
@@ -25,7 +26,7 @@ if you disagree, then **you _should not_ use our bot**
 
 **Effective Date:** November 7, 2026
 
-Welcome to Nutthon! By inviting, accessing, or using Nutthon, you agree to the following Terms of Service.
+Thanks for using Nutthon! By inviting, accessing, or using Nutthon, you **agree** to the following Terms of Service.
 
 ### 1. Acceptance of Terms
 
@@ -54,7 +55,7 @@ We reserve the right to:
 - Temporarily disable functionality.
 - Discontinue the service.
 
-We do not guarantee uninterrupted availability.
+We do **not** guarantee uninterrupted availability.
 
 ### 4. Restrictions and Termination
 
@@ -70,11 +71,11 @@ We are not responsible for interruptions, changes, or issues originating from th
 
 Nutthon is provided **"AS IS"** and **"AS AVAILABLE"**, to the extent permitted by applicable law.
 
-We do not guarantee that every feature will operate without errors.
+We do **not** guarantee that every feature will operate without errors.
 
 ## Experimental Software
 
-Nutthon is currently in a **PURELY EXPERIMENTAL** development stage.
+Nutthon is currently in the **BETA** development stage.
 
 By using Nutthon, you acknowledge that:
 
@@ -98,7 +99,7 @@ By using Nutthon, you agree to these Terms of Service.
 
 # Privacy Policy
 
-UPDATED AS OF 14 DECEMBER 2026
+**UPDATED AS OF 14 DECEMBER 2026**
 
 This Privacy Policy explains how Nutthon collects, stores, and uses information when you interact with the bot.
 
@@ -162,7 +163,7 @@ For questions, concerns, or reports regarding these Terms of service or Privacy 
 
 - **Developer:** Nut, contactable by [Discord](https://discord.com/users/1426434936365383761)
 - **Support Server:** [Nut.com](https://discord.gg/BnpPe5sh5c)
-- **Through nutthon:** There will be a "/nutthon-report" command soon, Stay tuned!
+- **Through nutthon:** There will be a "/nutthon-report" command ***soon***, Stay tuned!
 
 ---
 
@@ -174,7 +175,7 @@ Nutthon is a bot tweaked for the fun of users, server commands, and much more!
 
 Although it may seem great, if you havent seen the [TOS](#terms-of-service) _which you should go check out_,
 
-Nutthon is **PURELY EXPERIMENTAL** and may have but not limited to:
+Nutthon is in **BETA** and may have but not limited to:
 
 - Bugs
 - Latency issues
@@ -182,7 +183,7 @@ Nutthon is **PURELY EXPERIMENTAL** and may have but not limited to:
 
 If you like Nutthon, you should check out my other creations/creations i'm affiliated with!:
 
-- TOWERCORE (It has Nutthon too!): [Discord server](https://discord.gg/j85aGYx7K), Roblox Game(Sorry, not released to the public... yet.)
+- TOWERCORE (It has Nutthon too!): [Discord server](https://discord.gg/j85aGYx7K), Roblox Game not released yet.
 
 ## Will new features be added?
 
