@@ -1,5 +1,12 @@
 # Changelog
 
+## BETA-2
+
+- Added /nutthon-report
+- Removed herobrine
+- Fixed a bug (and probably added some more)
+- DASHBOARD SOON! SPREAD THE WORD
+
 ## BETA
 
 - Added ticket system.
