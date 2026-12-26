@@ -164,7 +164,7 @@ For questions, concerns, or reports regarding these Terms of service, Privacy Po
 
 - **Developer:** Nut, contactable by [Discord](https://discord.com/users/1426434936365383761)
 - **Discord Server:** [Nut.com](https://discord.gg/BnpPe5sh5c)
-- **Through nutthon:** There will be a "/nutthon-report" command ***soon***, Stay tuned!
+- **Through nutthon:** Use /nutthon-report and Fill in the fields to report something!
 
 ---
 
