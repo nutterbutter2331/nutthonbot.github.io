@@ -159,10 +159,10 @@ By using Nutthon, you acknowledge this Privacy Policy.
 
 ### Contact
 
-For questions, concerns, or reports regarding these Terms of service or Privacy Policy, contact:
+For questions, concerns, or reports regarding these Terms of service, Privacy Policy or anything about nutthon in general, contact:
 
 - **Developer:** Nut, contactable by [Discord](https://discord.com/users/1426434936365383761)
-- **Support Server:** [Nut.com](https://discord.gg/BnpPe5sh5c)
+- **Discord Server:** [Nut.com](https://discord.gg/BnpPe5sh5c)
 - **Through nutthon:** There will be a "/nutthon-report" command ***soon***, Stay tuned!
 
 ---
