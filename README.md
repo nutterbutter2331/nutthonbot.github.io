@@ -190,10 +190,4 @@ If you like Nutthon, you should check out my other creations / creations i'm aff
 
 Yes! Quite frequently actually, as this is WIP and is experimental.
 
-=======
-~~But, of course, with great things come great interruptions.~~
-
-~~Nutthon will be turned off frequently and is only online from Singapore Time 12pm-9pm (maybe even later).~~
-
 Nutthon finally has a working server thanks to Railway, thank you for supporting Nutthon!
->>>>>>> ff22b607be0c24411a0672da2d74773a22404d07

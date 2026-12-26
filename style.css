@@ -1,0 +1,21 @@
+#content {
+    text-align: left;
+}
+#topbar {
+    background-color: black;
+    color: white;
+    width: max-content;
+    height: 50px;
+}
+body {
+    font-family: sans-serif;
+    background-color: rgb(80, 85, 90);
+    font-size: large;
+    max-height: fit-content;
+}
+a {
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
