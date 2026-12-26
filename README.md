@@ -182,7 +182,7 @@ Nutthon is in **BETA** and may have but not limited to:
 - Latency issues
 - Probable abuse by users
 
-If you like Nutthon, you should check out my other creations/creations i'm affiliated with!:
+If you like Nutthon, you should check out my other creations / creations i'm affiliated with!:
 
 - TOWERCORE (It has Nutthon too!): [Discord server](https://discord.gg/j85aGYx7K), Roblox Game not released yet.
 
